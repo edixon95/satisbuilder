@@ -1,0 +1,362 @@
+{
+ "Build_AlienPowerBuilding_C": {
+  "position": [
+   0,
+   39.2,
+   0
+  ],
+  "verified": false
+ },
+ "Build_AssemblerMk1_C": {
+  "position": [
+   0,
+   8,
+   -0.5
+  ],
+  "verified": false
+ },
+ "Build_Blender_C": {
+  "position": [
+   0,
+   13.8,
+   0
+  ],
+  "verified": false
+ },
+ "Build_CeilingLight_C": {
+  "position": [
+   0,
+   0,
+   -0.5
+  ],
+  "verified": false
+ },
+ "Build_ConstructorMk1_C": {
+  "position": [
+   2.1,
+   6.87,
+   -4.7
+  ],
+  "verified": true
+ },
+ "Build_Converter_C": {
+  "position": [
+   0,
+   17.5,
+   0
+  ],
+  "verified": false
+ },
+ "Build_DroneStation_C": {
+  "position": [
+   0,
+   14.5,
+   0
+  ],
+  "verified": false
+ },
+ "Build_FloodlightPole_C": {
+  "position": [
+   0,
+   34,
+   0
+  ],
+  "verified": false
+ },
+ "Build_FluidTruckStation_C": {
+  "position": [
+   -2.4,
+   9.55,
+   -10.1
+  ],
+  "verified": false
+ },
+ "Build_FoundryMk1_C": {
+  "position": [
+   0,
+   9,
+   -0.5
+  ],
+  "verified": false
+ },
+ "Build_FrackingSmasher_C": {
+  "position": [
+   0,
+   22.5,
+   0
+  ],
+  "verified": false
+ },
+ "Build_GeneratorBiomass_Automated_C": {
+  "position": [
+   1.57,
+   6.4,
+   3.16
+  ],
+  "verified": true
+ },
+ "Build_GeneratorCoal_C": {
+  "position": [
+   -2.65,
+   9.375,
+   -13
+  ],
+  "verified": false
+ },
+ "Build_GeneratorFuel_C": {
+  "position": [
+   0,
+   26.5679,
+   0
+  ],
+  "verified": false
+ },
+ "Build_GeneratorGeoThermal_C": {
+  "position": [
+   0,
+   32,
+   0
+  ],
+  "verified": false
+ },
+ "Build_GeneratorNuclear_C": {
+  "position": [
+   0,
+   36,
+   0
+  ],
+  "verified": false
+ },
+ "Build_HadronCollider_C": {
+  "position": [
+   18.3,
+   5.85,
+   -8.75
+  ],
+  "verified": false
+ },
+ "Build_JumpPadAdjustable_C": {
+  "position": [
+   0,
+   3,
+   0
+  ],
+  "verified": false
+ },
+ "Build_JumpPadTilted_C": {
+  "position": [
+   0,
+   6,
+   0
+  ],
+  "verified": false
+ },
+ "Build_JumpPad_C": {
+  "position": [
+   0,
+   6,
+   0
+  ],
+  "verified": false
+ },
+ "Build_LandingPad_C": {
+  "position": [
+   0,
+   5,
+   0.5
+  ],
+  "verified": false
+ },
+ "Build_ManufacturerMk1_C": {
+  "position": [
+   0,
+   11,
+   -1
+  ],
+  "verified": false
+ },
+ "Build_MinerMk1_C": {
+  "position": [
+   1.26,
+   18,
+   0.16
+  ],
+  "verified": true
+ },
+ "Build_MinerMk2_C": {
+  "position": [
+   1.35,
+   18,
+   0.24
+  ],
+  "verified": false
+ },
+ "Build_MinerMk3_C": {
+  "position": [
+   1.4,
+   17.95,
+   0.2
+  ],
+  "verified": false
+ },
+ "Build_OilPump_C": {
+  "position": [
+   0,
+   18.2,
+   1.4000000000000004
+  ],
+  "verified": false
+ },
+ "Build_OilRefinery_C": {
+  "position": [
+   0,
+   30,
+   0
+  ],
+  "verified": false
+ },
+ "Build_Packager_C": {
+  "position": [
+   0,
+   12,
+   0
+  ],
+  "verified": false
+ },
+ "Build_PipelinePumpMk2_C": {
+  "position": [
+   0,
+   0.6,
+   0
+  ],
+  "verified": false
+ },
+ "Build_PipelinePump_C": {
+  "position": [
+   0.22000000000000008,
+   0.6,
+   0
+  ],
+  "verified": false
+ },
+ "Build_PortalSatellite_C": {
+  "position": [
+   0,
+   10,
+   0
+  ],
+  "verified": false
+ },
+ "Build_Portal_C": {
+  "position": [
+   0,
+   12,
+   0
+  ],
+  "verified": false
+ },
+ "Build_PowerPoleMk1_C": {
+  "position": [
+   0,
+   7,
+   0
+  ],
+  "verified": true
+ },
+ "Build_PowerPoleMk2_C": {
+  "position": [
+   0,
+   8.2,
+   0
+  ],
+  "verified": false
+ },
+ "Build_PowerPoleMk3_C": {
+  "position": [
+   0,
+   9.5,
+   0
+  ],
+  "verified": false
+ },
+ "Build_QuantumEncoder_C": {
+  "position": [
+   8.5,
+   3.85,
+   -20.3
+  ],
+  "verified": false
+ },
+ "Build_RadarTower_C": {
+  "position": [
+   0,
+   118,
+   0
+  ],
+  "verified": false
+ },
+ "Build_ResourceSink_C": {
+  "position": [
+   2,
+   18.2,
+   0
+  ],
+  "verified": false
+ },
+ "Build_SmelterMk1_C": {
+  "position": [
+   2.2,
+   4.8,
+   -3.1
+  ],
+  "verified": true
+ },
+ "Build_StreetLight_C": {
+  "position": [
+   0,
+   4.65,
+   0
+  ],
+  "verified": false
+ },
+ "Build_TrainDockingStationLiquid_C": {
+  "position": [
+   0,
+   20,
+   0
+  ],
+  "verified": false
+ },
+ "Build_TrainDockingStation_C": {
+  "position": [
+   0,
+   20,
+   0
+  ],
+  "verified": false
+ },
+ "Build_TrainStation_C": {
+  "position": [
+   0,
+   21,
+   0
+  ],
+  "verified": false
+ },
+ "Build_TruckStation_C": {
+  "position": [
+   -2.4,
+   9.55,
+   -10.1
+  ],
+  "verified": false
+ },
+ "Build_WaterPump_C": {
+  "position": [
+   0,
+   15,
+   4
+  ],
+  "verified": false
+ }
+}

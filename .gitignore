@@ -1,0 +1,6 @@
+node_modules
+dist
+# Never commit personal saves or the original game file
+*.sav
+*.sbp
+en-US.json
